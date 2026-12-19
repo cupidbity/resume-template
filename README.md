@@ -2,6 +2,8 @@
 
 A one-page resume template for software engineering internships and new grad roles. It's the same format I used to land a FAANG internship.
 
+![The template filled in with sample data](resume-example.png)
+
 ## What's here
 
 | File | What it is |
