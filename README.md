@@ -14,6 +14,7 @@ A one-page resume template for software engineering internships and new grad rol
 
 ## Tips
 
+- **Apply EARLY. It matters.** Roles fill up fast, so check job postings as often as you can and apply as soon as something opens.
 - **Keep it to 1 page.**
 - **Keep each bullet point to 1 line.**
 - **Limit each experience to 3-5 bullet points.**
